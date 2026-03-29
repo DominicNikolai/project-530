@@ -1,6 +1,5 @@
 const c = b.getContext('2d');
 const MAX = 960;
-
 let time = 0;
 let frame = 0;
 let timeNextFrame = 0;
