@@ -32,11 +32,9 @@ const update = () => {
   for (const v of vines) {
     const dx = (Math.cos(v.a) * v.w) / 2;
     const dy = (Math.sin(v.a) * v.w) / 2;
-
     v.x += dx;
     v.y += dy;
     v.a += v.ai / v.w / 0.8;
-
     v.p.splice(0, v.p.length - 200);
     v.p.push({ x: v.x, y: v.y, dx, dy });
 
