@@ -52,11 +52,9 @@ const update = () => {
   if (b.width !== W) b.width = W;
 
   c.save();
-
   c.globalCompositeOperation = 'destination-out';
   c.fillStyle = 'rgba(0,0,0,.0015)';
   c.fillRect(0, 0, W, H);
-
   c.globalCompositeOperation = 'source-over';
   c.translate(W / 2, H / 2);
 
