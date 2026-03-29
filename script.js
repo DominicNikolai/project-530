@@ -44,13 +44,10 @@ const update = () => {
       v.ai = Math.random() - 0.5;
     }
   }
-
   const H = innerHeight;
   const W = ((H * innerWidth) / innerHeight) | 0;
-
   if (b.height !== H) b.height = H;
   if (b.width !== W) b.width = W;
-
   c.save();
   c.globalCompositeOperation = 'destination-out';
   c.fillStyle = 'rgba(0,0,0,.0015)';
